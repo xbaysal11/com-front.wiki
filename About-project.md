@@ -21,7 +21,7 @@ Students can get all up-to-date information in one place fast and easy!
 - DevOps engineer - Azatbek Kanybekov
 
 ### Useful Links:
-* [Project's dashboard](https://trello.com/b/fLFkaMVy/com-soft)
+* [Project dashboard](https://trello.com/b/fLFkaMVy/com-soft)
 * [Deployed demo application](https://xbaysal11.github.io/com-front/)
 * [Design mockups](https://www.figma.com/file/L6LKuaaWG5xEUfr1GZrICN/Untitled?node-id=38%3A0)
 
