@@ -41,3 +41,4 @@ After you have done working on your feature, push your branch to origin
 git push origin "${Name_of_your_feature}"
 ```
 and create a Pull request assigning a teammate and sending him a message so that he could review your changes and merge them to production branch.
+[read more on this approach at gitflow article...](https://datasift.github.io/gitflow/IntroducingGitFlow.html)
