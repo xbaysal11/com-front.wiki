@@ -13,12 +13,11 @@ Students can get all up-to-date information in one place fast and easy!
 - Project Manager - Nasip Salmakhunov
 - Team Lead - Baisalbek Daniiarov
 - UX/UI designer - Aidarbek Zamirbekov
-- Front-End developer - Abdraim Kenenbaev
-- Front-End developer - Ildar Saifulin
+- Front-End developer - Timur Zhusuev
+- Front-End developer - Abdrakhman Niyazahunov
 - Front-End developer - Islam Murtazaev
-- QA engineer - Timur Zhusuev
-- QA engineer - Abdrakhman Niyazahunov
-- DevOps engineer - Azatbek Kanybekov
+- QA engineer - Abdraim Kenenbaev
+- QA engineer - Ildar Saifulin
 
 ### Useful Links:
 * [Project dashboard](https://trello.com/b/fLFkaMVy/com-soft)
