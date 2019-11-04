@@ -8,7 +8,7 @@
 
 ### 5.3 Security Requirements
 
-<Spesicfted or created by the product. Define any user identity authentication requirements. Refer to any external policies or regulations containing security issues that affect the product. Define any security or privacy certifications that must be satisfied.>
+<Spesicfted or created by the product. Define any user identity authentication requirements. Refer to any external policies or reguzz,,lations containing security issues that affect the product. Define any security or privacy certifications that must be satisfied.>
 
 ### 5.4 Software Quality Attributes
 
