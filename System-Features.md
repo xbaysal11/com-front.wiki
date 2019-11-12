@@ -7,6 +7,30 @@
 
 
     As Student I want to click on faculty menu item, So I can see the list of all lecturers
-    Acceptance Criteria
-       * When I click on Calendar -> Academic calendar menu item in navbar, I can see academic calendar of the University
-       * When I click on Academic calendar I am redirected http://iaau.edu.kg/view/public/page…?id=281
+    
+    Acceptance Criteria:
+    
+    * when I click on "Faculty" item in the navbar a list of lecturers is opened and listed with their Name, Postition and Image
+    * list of lecturers is divided by the rows
+    * on the one row there is 4 lecturers
+    * lectures represented by their image, name, position
+    * Image if forming rectangle and at the bottom of image is name, position
+    * image,name, position, must be clickable
+    * image size 163x200 px
+    * image must be visible, and not be under name and position of the lecturer
+
+FAP2 
+
+
+    As Student I want to click on lecturers images or name So I can see the biography, their contacts location, 
+    given lectures and areas of study
+    
+    Acceptance Criteria:
+ 
+    * After FAP1 is finished
+    * when I click on lecturer on "Faculty" page, a lecturer description is opened(with image, contacts, location, 
+      biography, given lectures, publications, areas of study
+    * when page is loaded image must be on the left side and contacts on the right
+    * image size is 163x200 px
+    * contacts contains (number, email, office location)
+    * After Image and contacts goes Biography, Publications, Given Courses
