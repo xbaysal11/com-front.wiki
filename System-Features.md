@@ -85,3 +85,33 @@ CAL4
     Acceptance Criteria:
     a) when I click on the Finals Schedule I can see the schedule of Final Exams that will be in the near future
     b) same as CAL3 but for Final exams
+
+### 4.2 Department
+![]()
+DEP1
+
+
+    As a user I want to view the news So I can keep up to date with the university
+
+    Acceptance Criteria:
+
+    a) When I click on Department -> News menu item in navbar, I can see boxes with news or  events in 
+       university.
+    b) When I click on Department -> News menu item in navbar, In every box the Date of event with related 
+       picture 
+       appear.
+    c) When I click on Department -> News menu item in navbar, In every box the Title and Description of every 
+       event is written.
+    d) When I click on Department -> News menu item in navbar, in every box the meet point of event is 
+       specified.
+
+DEP2
+
+
+    As a user I want to click on the "Info" menu item So I can read "What is Computer Science?"
+
+    a)When I click on Department -> Info item in navbar, I can see information about impact of new technology on human life.
+    b)When I click on Department -> Info item in navbar, I can see first picture on the left about computer science..
+    c)When I click on Department -> Info item in navbar, I can see the information about courses in Computer Science Department.
+    d)When I click on Department -> Info item in navbar, I can see second picture on the right.
+
